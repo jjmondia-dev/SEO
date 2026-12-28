@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Cart and demonstration checkout are marked noindex in their page HTML.
+# Do not disallow them here: crawlers must be able to read the noindex directive.
+# Static CSS, JavaScript, and product content remain crawlable.
+
+# Replace this placeholder host after final domain selection:
+Sitemap: https://pc1.freedev.app/sitemap.xml

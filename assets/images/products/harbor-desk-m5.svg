@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Clean understated desktop computer tower">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#EAF3FF"/></linearGradient><linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fbfe"/><stop offset=".6" stop-color="#d4dfeb"/><stop offset="1" stop-color="#aabbd0"/></linearGradient><linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaf1f8"/><stop offset="1" stop-color="#9aaec4"/></linearGradient><filter id="sh"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <path fill="url(#bg)" d="M0 0h1200v900H0z"/><ellipse cx="598" cy="761" rx="225" ry="35" fill="#0B1F3A" opacity=".18" filter="url(#sh)"/>
+  <path d="m409 184 328-1 111 62v468l-111 61-328-9z" fill="url(#side)" stroke="#7b8fa7" stroke-width="4"/><path d="m737 183 111 62v468l-111 61z" fill="url(#front)" stroke="#7b8fa7" stroke-width="4"/>
+  <path d="m430 217 287-1 1 516-286-8z" fill="#dce5ef" opacity=".7"/><path d="m741 216 82 45v439l-82 44z" fill="#eef3f8" stroke="#b8c6d5" stroke-width="3"/>
+  <path d="M764 263h36v5h-36z" fill="#8093aa"/><circle cx="782" cy="302" r="8" fill="#b1bfce" stroke="#8294a8" stroke-width="3"/><path d="M771 333h23v4h-23z" fill="#9cacbf"/>
+  <g stroke="#aab9c9" stroke-width="3" opacity=".85"><path d="M760 396h44"/><path d="M760 411h44"/><path d="M760 426h44"/><path d="M760 441h44"/><path d="M760 456h44"/><path d="M760 471h44"/><path d="M760 486h44"/><path d="M760 501h44"/><path d="M760 516h44"/><path d="M760 531h44"/><path d="M760 546h44"/><path d="M760 561h44"/></g>
+  <path d="m423 700 322 8 100-39v30l-108 57-322-9z" fill="#71869e" opacity=".62"/><path d="M436 735q162 37 284 2" fill="none" stroke="#fff" stroke-width="5" opacity=".75"/>
+</svg>

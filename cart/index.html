@@ -1,0 +1,67 @@
+﻿<!doctype html>
+<html lang="en-PH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Demonstration Cart | PC One</title>
+    <meta
+      name="description"
+      content="Review and manage fictional sample items in the PC One demonstration shopping cart."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link
+      rel="canonical"
+      href="https://pc1.freedev.app/cart/"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script src="/deployment-config.js"></script>
+    <script defer src="/js/catalog.js"></script>
+    <script defer src="/js/site.js"></script>
+    <script defer src="/js/shop.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="notice">Demonstration cart only &middot; No orders or payments</div>
+    <header class="header">
+      <div class="wrap headrow">
+        <a class="brand" href="/"><span class="brand-mark">P</span> PC One</a
+        ><button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Menu
+        </button>
+        <nav class="nav" id="main-nav" aria-label="Main navigation">
+          <a href="/laptops/">Laptops</a><a href="/desktops/">Desktop PCs</a
+          ><a href="/components/">Components</a
+          ><a href="/peripherals/">Peripherals</a>
+        </nav>
+        <a class="cart-link" href="/cart/"
+          >Demo cart (<span data-cart-count>0</span>)</a
+        >
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> / Demonstration cart
+      </nav>
+      <header class="page-intro">
+        <span class="eyebrow">Local browser demo</span>
+        <h1>Your demonstration cart</h1>
+        <p>
+          Items are stored in this browser using localStorage. Sample prices and
+          totals are fictional; no real purchase can be made.
+        </p>
+      </header>
+      <div data-cart-view></div>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-bottom">
+        PC One is fictional. Cart actions only change local demonstration data.
+      </div>
+    </footer>
+  </body>
+</html>
+
+

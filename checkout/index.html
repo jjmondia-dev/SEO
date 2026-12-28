@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="en-PH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Demonstration Checkout Review | PC One</title>
+    <meta
+      name="description"
+      content="Review sample cart items in a clearly labeled non-purchasing checkout demonstration."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <link
+      rel="canonical"
+      href="https://pc1.freedev.app/checkout/"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <script src="/deployment-config.js"></script>
+    <script defer src="/js/catalog.js"></script>
+    <script defer src="/js/site.js"></script>
+    <script defer src="/js/shop.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="notice">
+      Demonstration checkout &middot; No payment processing or transaction
+    </div>
+    <header class="header">
+      <div class="wrap headrow">
+        <a class="brand" href="/"><span class="brand-mark">P</span> PC One</a
+        ><button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          Menu
+        </button>
+        <nav class="nav" id="main-nav" aria-label="Main navigation">
+          <a href="/laptops/">Laptops</a><a href="/desktops/">Desktop PCs</a
+          ><a href="/components/">Components</a
+          ><a href="/peripherals/">Peripherals</a>
+        </nav>
+        <a class="cart-link" href="/cart/"
+          >Demo cart (<span data-cart-count>0</span>)</a
+        >
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> / <a href="/cart/">Demo cart</a> / Checkout
+        demonstration
+      </nav>
+      <header class="page-intro">
+        <span class="eyebrow">No purchase flow</span>
+        <h1>Checkout demonstration</h1>
+        <p>
+          This screen exists only to exercise a shopping journey. It does not
+          collect personal or payment information, place orders, or send
+          purchase events.
+        </p>
+      </header>
+      <div data-checkout></div>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-bottom">
+        No transaction will be created. Return to the
+        <a href="/cart/">demonstration cart</a>.
+      </div>
+    </footer>
+  </body>
+</html>
+
+

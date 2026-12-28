@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Bright modern computer workstation with monitor, laptop, keyboard, and mouse">
+  <defs>
+    <linearGradient id="studio" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fdfefe"/><stop offset=".55" stop-color="#f3f8ff"/><stop offset="1" stop-color="#e3efff"/></linearGradient>
+    <linearGradient id="monitorShell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#526b88"/><stop offset=".24" stop-color="#0b1f3a"/><stop offset="1" stop-color="#203b5d"/></linearGradient>
+    <linearGradient id="display" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0b1f3a"/><stop offset=".4" stop-color="#1266d6"/><stop offset=".78" stop-color="#20a4f3"/><stop offset="1" stop-color="#c4edff"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#d6e1ed"/><stop offset="1" stop-color="#9eafc2"/></linearGradient>
+    <linearGradient id="laptopDeck" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8eff7"/><stop offset="1" stop-color="#a9b9cb"/></linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d8e5f3"/></linearGradient>
+    <filter id="softShadow" x="-.25" y="-.25" width="1.5" height="1.6"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="smallShadow" x="-.25" y="-.25" width="1.5" height="1.6"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <path fill="url(#studio)" d="M0 0h1200v900H0z"/>
+  <ellipse cx="615" cy="779" rx="465" ry="62" fill="#0b1f3a" opacity=".11" filter="url(#softShadow)"/>
+  <path d="M0 685q260-32 600-6 337 26 600-3v224H0z" fill="url(#desk)"/>
+  <path d="M0 686q295-34 602-8 312 25 598-2" fill="none" stroke="#c4d7ec" stroke-width="3"/>
+
+  <!-- Monitor body and softly illuminated display -->
+  <rect x="393" y="161" width="493" height="338" rx="20" fill="#0b1f3a" opacity=".16" filter="url(#smallShadow)"/>
+  <rect x="375" y="135" width="493" height="338" rx="18" fill="url(#monitorShell)" stroke="#091a32" stroke-width="5"/>
+  <rect x="391" y="151" width="461" height="302" rx="9" fill="url(#display)"/>
+  <path d="M400 410q106-128 219-75 84 39 222-148v267H400z" fill="#eaf3ff" opacity=".22"/>
+  <path d="M391 389q152-75 263-25 91 40 198-61v150H391z" fill="#0b1f3a" opacity=".2"/>
+  <circle cx="731" cy="226" r="74" fill="#fff" opacity=".14"/>
+  <path d="M600 473h43v112h-43z" fill="url(#silver)" stroke="#96a9be" stroke-width="3"/>
+  <path d="M529 582q94-30 188 0l51 23q9 5-2 11-140 25-285 0-11-4-2-10z" fill="url(#silver)" stroke="#91a4b9" stroke-width="3"/>
+
+  <!-- Laptop in the foreground -->
+  <path d="M192 405q2-11 13-11h226q12 0 14 11l28 183H162z" fill="url(#monitorShell)" stroke="#102b4c" stroke-width="4"/>
+  <path d="M208 413h220l23 158H184z" fill="url(#display)"/>
+  <path d="M188 550q93-72 175-41 44 17 86-35l6 97H184z" fill="#eaf3ff" opacity=".18"/>
+  <path d="M153 591h333l78 58q8 7-8 12-234 37-474 0-14-3-5-11z" fill="url(#laptopDeck)" stroke="#8fa3b8" stroke-width="3"/>
+  <path d="M181 598h274l46 38H154z" fill="#8095ab" opacity=".35"/>
+  <g fill="#f8fbff" stroke="#8397ad" stroke-width="1.5">
+    <path d="m208 604 29 1-1 9-29-1z"/><path d="m245 605 29 1-1 9-29-1z"/><path d="m282 606 29 1-1 9-29-1z"/><path d="m319 607 29 1-1 9-29-1z"/><path d="m356 608 29 1-1 9-29-1z"/><path d="m393 609 29 1-1 9-29-1z"/><path d="m234 621 42 1-1 9-42-1z"/><path d="m285 622 42 1-1 9-42-1z"/><path d="m336 623 42 1-1 9-42-1z"/><path d="m387 624 42 1-1 9-42-1z"/>
+  </g>
+  <path d="m263 642 120 3-1 5q-60 10-119 0z" fill="#aab9c9"/>
+
+  <!-- Compact keyboard and mouse -->
+  <path d="m520 656 389-14 48 105-431 26-42-101q-3-10 36-16z" fill="#243c59" stroke="#0b1f3a" stroke-width="4"/>
+  <path d="m533 669 366-13 32 78-398 23z" fill="#102947" stroke="#67809d" stroke-width="2"/>
+  <g fill="#42617f" stroke="#8fa7c2" stroke-width="2">
+    <path d="m550 677 36-1 4 14-36 1z"/><path d="m596 675 36-1 4 14-36 1z"/><path d="m642 674 36-1 4 14-36 1z"/><path d="m688 672 36-1 4 14-36 1z"/><path d="m734 671 36-1 4 14-36 1z"/><path d="m780 669 36-1 4 14-36 1z"/><path d="m826 667 36-1 4 14-36 1z"/>
+    <path d="m557 700 41-2 4 14-41 2z"/><path d="m609 698 41-2 4 14-41 2z"/><path d="m661 696 41-2 4 14-41 2z"/><path d="m713 694 41-2 4 14-41 2z"/><path d="m765 692 41-2 4 14-41 2z"/><path d="m817 690 41-2 4 14-41 2z"/>
+  </g>
+  <path d="M960 681c0-29 21-48 47-48s47 19 47 48v30q0 39-47 39t-47-39z" fill="url(#silver)" stroke="#8197af" stroke-width="4"/>
+  <path d="M1007 638v33" stroke="#71869d" stroke-width="3"/><path d="M1007 642v20" stroke="#20a4f3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M555 736q190 24 382-3" fill="none" stroke="#20a4f3" stroke-width="4" opacity=".6"/>
+</svg>
