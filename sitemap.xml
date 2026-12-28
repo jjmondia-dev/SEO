@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Replace the placeholder origin in every loc after selecting the final HTTPS domain. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pc1.freedev.app/</loc></url>
-  <url><loc>https://pc1.freedev.app/laptops/</loc></url>
-  <url><loc>https://pc1.freedev.app/desktops/</loc></url>
-  <url><loc>https://pc1.freedev.app/components/</loc></url>
-  <url><loc>https://pc1.freedev.app/peripherals/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/northstar-study-14/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/meridian-work-15/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/pixelforge-16/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/harbor-desk-m5/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/forge-tower-r7/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/atlas-studio-x/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/vector-core-6/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/lumen-27q/</loc></url>
-  <url><loc>https://pc1.freedev.app/products/keyline-mechanical-80/</loc></url>
-  <url><loc>https://pc1.freedev.app/about/</loc></url>
-  <url><loc>https://pc1.freedev.app/local/quezon-city/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//laptops/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//desktops/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//components/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//peripherals/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/northstar-study-14/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/meridian-work-15/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/pixelforge-16/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/harbor-desk-m5/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/forge-tower-r7/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/atlas-studio-x/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/vector-core-6/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/lumen-27q/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//products/keyline-mechanical-80/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//about/</loc></url>
+  <url><loc>https://jjmondia-dev.github.io/SEO//local/quezon-city/</loc></url>
 </urlset>

@@ -6,4 +6,4 @@ Allow: /
 # Static CSS, JavaScript, and product content remain crawlable.
 
 # Replace this placeholder host after final domain selection:
-Sitemap: https://pc1.freedev.app/sitemap.xml
+Sitemap: https://jjmondia-dev.github.io/SEO//sitemap.xml

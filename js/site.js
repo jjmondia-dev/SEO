@@ -2,18 +2,18 @@
   const config = window.PCONE_CONFIG || {};
   const origin = (config.siteOrigin || "").replace(/\/$/, "");
   document.querySelectorAll("[data-canonical]").forEach((el) => {
-    if (origin && !origin.includes("https://pc1.freedev.app"))
+    if (origin && !origin.includes("https://jjmondia-dev.github.io/SEO/"))
       el.href = origin + el.dataset.canonical;
   });
   const canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical && origin && !origin.includes("https://pc1.freedev.app"))
+  if (canonical && origin && !origin.includes("https://jjmondia-dev.github.io/SEO/"))
     canonical.href =
       origin +
       (location.pathname.endsWith("/")
         ? location.pathname
         : location.pathname + "/");
   const crumbs = document.querySelector(".crumbs");
-  if (crumbs && origin && !origin.includes("https://pc1.freedev.app")) {
+  if (crumbs && origin && !origin.includes("https://jjmondia-dev.github.io/SEO/")) {
     const items = [...crumbs.querySelectorAll("a")].map((a, i) => ({
       "@type": "ListItem",
       position: i + 1,
