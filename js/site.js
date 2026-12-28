@@ -1,35 +1,40 @@
 (function () {
   const config = window.PCONE_CONFIG || {};
-  const origin = (config.siteOrigin || "").replace(/\/$/, "");
+  const siteUrl = config.siteOrigin ? new URL(config.siteOrigin) : null;
+  const siteBasePath = siteUrl ? siteUrl.pathname.replace(/\/$/, "") : "";
+  const siteBase = siteUrl ? siteUrl.origin + siteBasePath : "";
+  function siteHref(path) {
+    const relativePath =
+      siteBasePath && path.startsWith(siteBasePath)
+        ? path.slice(siteBasePath.length)
+        : path;
+    return (
+      siteBase +
+      (relativePath.startsWith("/") ? relativePath : "/" + relativePath)
+    );
+  }
+  const pagePath = location.pathname.endsWith("/")
+    ? location.pathname
+    : location.pathname + "/";
   document.querySelectorAll("[data-canonical]").forEach((el) => {
-    if (origin && !origin.includes("https://jjmondia-dev.github.io/SEO/"))
-      el.href = origin + el.dataset.canonical;
+    if (siteBase) el.href = siteHref(el.dataset.canonical);
   });
   const canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical && origin && !origin.includes("https://jjmondia-dev.github.io/SEO/"))
-    canonical.href =
-      origin +
-      (location.pathname.endsWith("/")
-        ? location.pathname
-        : location.pathname + "/");
+  if (canonical && siteBase) canonical.href = siteHref(pagePath);
   const crumbs = document.querySelector(".crumbs");
-  if (crumbs && origin && !origin.includes("https://jjmondia-dev.github.io/SEO/")) {
+  if (crumbs && siteBase) {
     const items = [...crumbs.querySelectorAll("a")].map((a, i) => ({
       "@type": "ListItem",
       position: i + 1,
       name: a.textContent.trim(),
-      item: origin + a.getAttribute("href"),
+      item: siteHref(a.getAttribute("href")),
     }));
     const current = crumbs.textContent.split("/").pop().trim();
     items.push({
       "@type": "ListItem",
       position: items.length + 1,
       name: current,
-      item:
-        origin +
-        (location.pathname.endsWith("/")
-          ? location.pathname
-          : location.pathname + "/"),
+      item: siteHref(pagePath),
     });
     const schema = document.createElement("script");
     schema.type = "application/ld+json";

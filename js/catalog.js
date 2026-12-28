@@ -16,7 +16,7 @@ window.PCONE_PRODUCTS = [
       "512 GB solid-state storage (sample specification)",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/northstar-study-14.svg",
+    image: "/SEO/assets/images/products/northstar-study-14.svg",
     imageAlt: "Original studio product visual for the Northstar Study 14 fictional laptop",
   },
   {
@@ -35,7 +35,7 @@ window.PCONE_PRODUCTS = [
       "1 TB solid-state storage (sample specification)",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/meridian-work-15.svg",
+    image: "/SEO/assets/images/products/meridian-work-15.svg",
     imageAlt: "Original studio product visual for the Meridian Work 15 fictional laptop",
   },
   {
@@ -54,7 +54,7 @@ window.PCONE_PRODUCTS = [
       "16 GB memory (sample specification)",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/pixelforge-16.svg",
+    image: "/SEO/assets/images/products/pixelforge-16.svg",
     imageAlt: "Original studio product visual for the PixelForge 16 fictional gaming laptop",
   },
   {
@@ -73,7 +73,7 @@ window.PCONE_PRODUCTS = [
       "512 GB solid-state storage (sample specification)",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/harbor-desk-m5.svg",
+    image: "/SEO/assets/images/products/harbor-desk-m5.svg",
     imageAlt: "Original studio product visual for the Harbor Desk M5 fictional desktop PC",
   },
   {
@@ -92,7 +92,7 @@ window.PCONE_PRODUCTS = [
       "32 GB memory (sample specification)",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/forge-tower-r7.svg",
+    image: "/SEO/assets/images/products/forge-tower-r7.svg",
     imageAlt: "Original studio product visual for the Forge Tower R7 fictional gaming desktop",
   },
   {
@@ -111,7 +111,7 @@ window.PCONE_PRODUCTS = [
       "1 TB solid-state storage (sample specification)",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/atlas-studio-x.svg",
+    image: "/SEO/assets/images/products/atlas-studio-x.svg",
     imageAlt: "Original studio product visual for the Atlas Studio X fictional workstation",
   },
   {
@@ -130,7 +130,7 @@ window.PCONE_PRODUCTS = [
       "Compatibility not verified",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/vector-core-6.svg",
+    image: "/SEO/assets/images/products/vector-core-6.svg",
     imageAlt: "Original studio product visual for the Vector Core 6 fictional processor",
   },
   {
@@ -149,7 +149,7 @@ window.PCONE_PRODUCTS = [
       "Adjustable stand concept",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/lumen-27q.svg",
+    image: "/SEO/assets/images/products/lumen-27q.svg",
     imageAlt: "Original studio product visual for the Lumen 27Q fictional monitor",
   },
   {
@@ -167,7 +167,7 @@ window.PCONE_PRODUCTS = [
       "Wired connection concept",
       "Fictional demonstration product",
     ],
-    image: "/assets/images/products/keyline-mechanical-80.svg",
+    image: "/SEO/assets/images/products/keyline-mechanical-80.svg",
     imageAlt: "Original studio product visual for the Keyline Mechanical 80 fictional keyboard",
   },
 ];

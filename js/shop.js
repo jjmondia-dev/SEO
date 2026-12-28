@@ -14,7 +14,7 @@
         })[c],
     );
   const card = (p) =>
-    `<article class="product-card"><a href="/products/${p.id}/" data-product-select="${p.id}"><div class="product-art"><img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="900" loading="lazy"></div><div class="product-info"><span class="tag">${esc(p.type)}</span><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><div class="product-meta"><span><span class="sample-price">${money(p.price)}</span><span class="demo-label">Demo product</span></span><span class="card-link">View details →</span></div></div></a></article>`;
+    `<article class="product-card"><a href="/SEO/products/${p.id}/" data-product-select="${p.id}"><div class="product-art"><img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="900" loading="lazy"></div><div class="product-info"><span class="tag">${esc(p.type)}</span><h3>${esc(p.name)}</h3><p>${esc(p.short)}</p><div class="product-meta"><span><span class="sample-price">${money(p.price)}</span><span class="demo-label">Demo product</span></span><span class="card-link">View details →</span></div></div></a></article>`;
   document.querySelectorAll("[data-product-grid]").forEach((grid) => {
     const category = grid.dataset.productGrid;
     let list = products.filter((p) => !category || p.category === category);
@@ -70,7 +70,7 @@
     const id = detail.dataset.productDetail,
       p = products.find((x) => x.id === id);
     if (p) {
-      detail.innerHTML = `<div class="product-large-art"><img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="900"></div><div><span class="tag">${esc(p.type)}</span><h1>${esc(p.name)}</h1><p><span class="sample-price">${money(p.price)}</span><span class="demo-label">Demo product</span></p><p>${esc(p.description)}</p><h2>Sample details</h2><ul class="spec-list">${p.specs.map((s) => `<li>${esc(s)}</li>`).join("")}</ul><label for="quantity">Quantity</label><div class="qty-row"><input id="quantity" type="number" min="1" max="99" value="1"><button type="button" data-add="${p.id}">Add to demo cart</button></div><p><a href="/${p.category}/">Browse more ${p.category === "desktops" ? "desktop PCs" : p.category}</a></p></div>`;
+      detail.innerHTML = `<div class="product-large-art"><img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="900"></div><div><span class="tag">${esc(p.type)}</span><h1>${esc(p.name)}</h1><p><span class="sample-price">${money(p.price)}</span><span class="demo-label">Demo product</span></p><p>${esc(p.description)}</p><h2>Sample details</h2><ul class="spec-list">${p.specs.map((s) => `<li>${esc(s)}</li>`).join("")}</ul><label for="quantity">Quantity</label><div class="qty-row"><input id="quantity" type="number" min="1" max="99" value="1"><button type="button" data-add="${p.id}">Add to demo cart</button></div><p><a href="/SEO/${p.category}/">Browse more ${p.category === "desktops" ? "desktop PCs" : p.category}</a></p></div>`;
       window.PCONE_track("view_item", {
         currency: "PHP",
         value: p.price,
@@ -128,11 +128,11 @@
           .filter((x) => x.p);
       if (!valid.length) {
         cartRoot.innerHTML =
-          '<div class="empty-state"><h2>Your demo cart is empty</h2><p>Add a fictional sample product to try the cart.</p><a class="button" href="/laptops/">Browse catalog</a></div>';
+          '<div class="empty-state"><h2>Your demo cart is empty</h2><p>Add a fictional sample product to try the cart.</p><a class="button" href="/SEO/laptops/">Browse catalog</a></div>';
         return;
       }
       const total = valid.reduce((s, x) => s + x.p.price * x.quantity, 0);
-      cartRoot.innerHTML = `<div class="table-scroll"><table class="cart-table"><thead><tr><th>Sample item</th><th>Sample price</th><th>Quantity</th><th>Subtotal</th><th><span class="sr-only">Remove item</span></th></tr></thead><tbody>${valid.map((x) => `<tr><td><a href="/products/${x.p.id}/"><strong>${esc(x.p.name)}</strong></a><br><small>Fictional product</small></td><td>${money(x.p.price)}</td><td><label class="sr-only" for="q-${x.p.id}">Quantity for ${esc(x.p.name)}</label><input id="q-${x.p.id}" type="number" min="1" max="99" value="${x.quantity}" data-qty="${x.p.id}"></td><td>${money(x.p.price * x.quantity)}</td><td><button class="secondary" data-remove="${x.p.id}" aria-label="Remove ${esc(x.p.name)}">Remove</button></td></tr>`).join("")}</tbody></table></div><div class="cart-total"><p>Simulated subtotal</p><strong>${money(total)}</strong><p>Demonstration only. No order or payment will be made.</p></div><div class="cart-actions"><button data-clear>Clear demo cart</button><a class="button" href="/checkout/">Continue to demo checkout</a><a class="button secondary" href="/laptops/">Continue browsing</a></div>`;
+      cartRoot.innerHTML = `<div class="table-scroll"><table class="cart-table"><thead><tr><th>Sample item</th><th>Sample price</th><th>Quantity</th><th>Subtotal</th><th><span class="sr-only">Remove item</span></th></tr></thead><tbody>${valid.map((x) => `<tr><td><a href="/SEO/products/${x.p.id}/"><strong>${esc(x.p.name)}</strong></a><br><small>Fictional product</small></td><td>${money(x.p.price)}</td><td><label class="sr-only" for="q-${x.p.id}">Quantity for ${esc(x.p.name)}</label><input id="q-${x.p.id}" type="number" min="1" max="99" value="${x.quantity}" data-qty="${x.p.id}"></td><td>${money(x.p.price * x.quantity)}</td><td><button class="secondary" data-remove="${x.p.id}" aria-label="Remove ${esc(x.p.name)}">Remove</button></td></tr>`).join("")}</tbody></table></div><div class="cart-total"><p>Simulated subtotal</p><strong>${money(total)}</strong><p>Demonstration only. No order or payment will be made.</p></div><div class="cart-actions"><button data-clear>Clear demo cart</button><a class="button" href="/SEO/checkout/">Continue to demo checkout</a><a class="button secondary" href="/SEO/laptops/">Continue browsing</a></div>`;
       cartRoot.querySelectorAll("[data-qty]").forEach((input) =>
         input.addEventListener("change", () => {
           const q = Math.max(1, Math.min(99, Number(input.value) || 1)),
@@ -174,10 +174,10 @@
         .filter((x) => x.p);
     if (!valid.length) {
       checkout.innerHTML =
-        '<div class="empty-state"><h2>There are no items to review</h2><p>Your demo cart is empty.</p><a class="button" href="/laptops/">Browse fictional products</a></div>';
+        '<div class="empty-state"><h2>There are no items to review</h2><p>Your demo cart is empty.</p><a class="button" href="/SEO/laptops/">Browse fictional products</a></div>';
     } else {
       const total = valid.reduce((s, x) => s + x.p.price * x.quantity, 0);
-      checkout.innerHTML = `<div class="checkout-box"><div class="disclosure"><strong>Demonstration checkout only.</strong> This screen does not accept payment, place an order, or collect personal information.</div><div class="steps"><span>1. Demo cart</span><span aria-current="step">2. Review</span><span>3. No purchase</span></div><h2>Review sample items</h2><ul>${valid.map((x) => `<li>${esc(x.p.name)} × ${x.quantity} — ${money(x.p.price * x.quantity)}</li>`).join("")}</ul><p><strong>Simulated subtotal: ${money(total)}</strong></p><p>There is no submit-order action in this demonstration.</p><a class="button secondary" href="/cart/">Return to demo cart</a></div>`;
+      checkout.innerHTML = `<div class="checkout-box"><div class="disclosure"><strong>Demonstration checkout only.</strong> This screen does not accept payment, place an order, or collect personal information.</div><div class="steps"><span>1. Demo cart</span><span aria-current="step">2. Review</span><span>3. No purchase</span></div><h2>Review sample items</h2><ul>${valid.map((x) => `<li>${esc(x.p.name)} × ${x.quantity} — ${money(x.p.price * x.quantity)}</li>`).join("")}</ul><p><strong>Simulated subtotal: ${money(total)}</strong></p><p>There is no submit-order action in this demonstration.</p><a class="button secondary" href="/SEO/cart/">Return to demo cart</a></div>`;
       window.PCONE_track("begin_checkout", {
         currency: "PHP",
         value: total,
